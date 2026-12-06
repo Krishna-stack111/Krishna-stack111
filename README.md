@@ -1,4 +1,5 @@
 🧪 Hi it's Krishna 
+
 I'm a final-year Chemical Engineering student at KKWIEER, Nashik, with a Diploma in Pharmacy underneath it, so I'm comfortable on both the plant-engineering side and the active-ingredient side of a process.
 
 My approach starts with visualization. I use design and simulation tools to map out a process before it's built, then analyse run data and build feedback loops so the process improves with every iteration. I work across extraction, separation, adsorption and recycling, and I like connecting the science to scalable, sustainable outcomes.
