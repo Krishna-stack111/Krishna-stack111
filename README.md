@@ -1,29 +1,31 @@
-🧪 Hi it's Krishna 
+<p align="center">
+  <img src="./assets/hero-studio.svg" width="100%" alt="Pixel Studio — Krishna Malode" />
+</p>
 
-I'm a final-year Chemical Engineering student at KKWIEER, Nashik, with a Diploma in Pharmacy underneath it, so I'm comfortable on both the plant-engineering side and the active-ingredient side of a process.
+The window shows the weather in India right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.
 
-My approach starts with visualization. I use design and simulation tools to map out a process before it's built, then analyse run data and build feedback loops so the process improves with every iteration. I work across extraction, separation, adsorption and recycling, and I like connecting the science to scalable, sustainable outcomes.
+[GitHub](https://github.com/Krishna-stack111)
 
-What I'm looking for
-Internships and graduate-engineer roles in process development, process safety, and sustainable scale-up, in core plant/process engineering or at the intersection of engineering and business.
+<p align="center">
+  <img src="./assets/about-card.svg" width="100%" alt="About Krishna Malode and GitHub stats" />
+</p>
 
-Let's connect
-💼 LinkedIn: linkedin.com/in/krishna-malode
-📧 Email: ksmalode370723@kkwagh.edu.in
-📍 Nashik, Maharashtra, India
+<p align="center">
+  <img src="./assets/projects-header.svg" width="100%" alt="Projects" />
+</p>
 
+<p align="center">
+  <a href="https://github.com/Krishna-stack111/liquid-liquid-extraction-python"><img src="./assets/project-1.svg" width="49%" alt="liquid-liquid-extraction-python" /></a>
+  <a href="https://github.com/Krishna-stack111/HAZOP-Analysis-for-volatile-components-"><img src="./assets/project-2.svg" width="49%" alt="HAZOP-Analysis-for-volatile-components-" /></a>
+</p>
 
-<!--
-**Krishna-stack111/Krishna-stack111** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/Krishna-stack111/Pharm-Calculation-Simulation"><img src="./assets/project-3.svg" width="49%" alt="Pharm-Calculation-Simulation" /></a>
+  <a href="https://github.com/Krishna-stack111/Loreal-Sustainability-Challenge-Membrane-reactor"><img src="./assets/project-4.svg" width="49%" alt="Loreal-Sustainability-Challenge-Membrane-reactor" /></a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="./assets/activity-card.svg" width="100%" alt="Contribution activity and streaks" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<sub>Pixel Studio · Auto-updated via GitHub Actions</sub>
