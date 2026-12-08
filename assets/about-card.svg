@@ -22,7 +22,7 @@
   <!-- Stats bar card -->
   <rect x="0.5" y="206.5" width="859" height="77" rx="12" fill="#0e131b" stroke="#1f2937"/>
   
-        <text x="32" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="700" font-size="24" fill="#f8fafc">29</text>
+        <text x="32" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="700" font-size="24" fill="#f8fafc">38</text>
         <text x="32" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2" fill="#6e7681">COMMITS</text>
       
 
@@ -34,7 +34,7 @@
         <text x="456" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2" fill="#6e7681">STARS</text>
       
 
-        <text x="668" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="700" font-size="24" fill="#f8fafc">2D</text>
+        <text x="668" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="700" font-size="24" fill="#f8fafc">3D</text>
         <text x="668" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2" fill="#6e7681">BEST STREAK</text>
       
 </svg>
