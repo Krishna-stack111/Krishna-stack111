@@ -1,0 +1,10 @@
+{
+  "name": "krishna-pixel-studio-readme",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency Pixel Studio GitHub profile README skin generator for Krishna-stack111",
+  "scripts": {
+    "generate": "node scripts/generate.mjs"
+  }
+}

@@ -1,0 +1,72 @@
+KRISHNA PIXEL STUDIO — SIMPLE DEPLOYMENT GUIDE
+================================================
+
+Your profile skin is already created. This ZIP contains the files needed to
+put it into your GitHub profile repository:
+https://github.com/Krishna-stack111/Krishna-stack111
+
+EASIEST METHOD: GITHUB DESKTOP (NO TERMINAL / NO COMMANDS)
+
+1. Install GitHub Desktop:
+   https://desktop.github.com/
+
+2. Open GitHub Desktop and sign in to the GitHub account that owns
+   Krishna-stack111.
+
+3. Clone your profile repository:
+   - Click File > Clone repository.
+   - Open the URL tab.
+   - Paste:
+     https://github.com/Krishna-stack111/Krishna-stack111
+   - Choose a folder on your computer, then click Clone.
+
+4. Open the cloned repository folder:
+   - In GitHub Desktop, click Repository > Show in Explorer.
+   - Keep this folder open.
+
+5. Extract this ZIP file:
+   - Right-click the ZIP you downloaded.
+   - Choose Extract All.
+   - Open the extracted folder.
+   - Select ALL its contents (including the .github folder and DEPLOY_GUIDE.txt).
+   - Copy them into the cloned repository folder from step 4.
+   - If Windows asks whether to replace files, choose Replace.
+
+6. Save and upload the changes:
+   - Return to GitHub Desktop.
+   - You should see the changed/new files on the left.
+   - In the bottom-left Summary box, type:
+     Add Pixel Studio profile skin
+   - Click Commit to main.
+   - Click Push origin at the top.
+
+7. Check your profile:
+   - Open https://github.com/Krishna-stack111
+   - Refresh the page. Your README skin should appear.
+
+8. Start the automatic update once:
+   - Open https://github.com/Krishna-stack111/Krishna-stack111/actions
+   - Select "Update Pixel Studio README Skin".
+   - Click "Run workflow", then confirm "Run workflow".
+   - Wait for the run to finish. Future updates are scheduled every 6 hours.
+
+IMPORTANT NOTES
+---------------
+- Do NOT upload this ZIP file itself to GitHub. Extract it first, then copy
+  the files inside into the cloned repository folder.
+- Keep the folder structure intact. In particular, keep:
+    .github/workflows/update-skin.yml
+    assets/
+    scripts/
+- PREVIEW.html is intentionally not included; it is only a local preview.
+- The workflow uses GitHub's automatic GITHUB_TOKEN. You do not need
+  Antigravity tokens or a separate personal access token.
+- The workflow already requests contents: write permission. If GitHub
+  reports a permissions error during the Actions run, open repository
+  Settings > Actions > General > Workflow permissions, select
+  "Read and write permissions", and Save.
+
+IF YOU GET STUCK
+----------------
+Send a screenshot of the GitHub Desktop window or the error message.
+Do not share passwords, personal access tokens, or other secret credentials.
