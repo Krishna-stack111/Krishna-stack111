@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="422" height="124" viewBox="0 0 422 124" role="img" aria-label="Loreal-Sustainability-Challenge-Membrane-reactor">
+  <rect x="0.5" y="0.5" width="421" height="123" rx="10" fill="#0e131b" stroke="#1f2937"/>
+  <!-- Real-life vector icon badge -->
+  <rect x="18" y="31" width="62" height="62" rx="12" fill="#0f223d" stroke="#1d4ed8" stroke-opacity="0.45"/>
+  
+      <g stroke-linecap="round" stroke-linejoin="round">
+        <path d="M62 44c-11 0-20 6.5-22 17.5a11.5 11.5 0 0 0 11.5 13C61 74.5 64 62 62 44z" fill="#38bdf8" fill-opacity="0.22" stroke="#38bdf8" stroke-width="2.2"/>
+        <path d="M38 75c4-7 10-14 19-21" fill="none" stroke="#38bdf8" stroke-width="2"/>
+        <path d="M45 62c3-1 6 1 9 0" fill="none" stroke="#f8fafc" stroke-opacity="0.7" stroke-width="1.6" stroke-dasharray="2.2 2.2"/>
+      </g>
+    
+
+  <!-- Repo title & description -->
+  <text x="98" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="700" font-size="13.5" fill="#f8fafc">Loreal-Sustainability-C...</text>
+  <text x="98" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9ca3af">A project in progress.</text>
+
+  <!-- Stars & primary language -->
+  <text x="98" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#22c55e">★ 1</text>
+  <circle cx="347" cy="100" r="4.5" fill="#38bdf8"/>
+  <text x="402" y="104" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#9ca3af">Python</text>
+</svg>
