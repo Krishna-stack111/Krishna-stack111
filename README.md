@@ -2,8 +2,6 @@
   <img src="./assets/hero-studio.svg" width="100%" alt="Pixel Studio — Krishna Malode" />
 </p>
 
-The window shows the weather in India right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.
-
 [GitHub](https://github.com/Krishna-stack111)
 
 <p align="center">
