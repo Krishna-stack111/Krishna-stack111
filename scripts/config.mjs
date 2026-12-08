@@ -1,0 +1,32 @@
+export const CONFIG = {
+  username: process.env.GH_USERNAME || process.env.GITHUB_REPOSITORY_OWNER || 'Krishna-stack111',
+  displayName: 'Krishna Malode',
+  locationLabel: 'India',
+  // Coordinates for live weather in the Pixel Studio window (Central India default)
+  weatherLat: 20.5937,
+  weatherLon: 78.9629,
+  timezone: 'Asia/Kolkata',
+  maxProjects: 4,
+  theme: {
+    bgOuter: '#0d1117',
+    bgCard: '#0e131b',
+    bgInner: '#131924',
+    border: '#1f2937',
+    accentGreen: '#22c55e',
+    accentGreenSoft: '#4ade80',
+    textPrimary: '#f8fafc',
+    textSecondary: '#9ca3af',
+    textMuted: '#6e7681',
+  },
+  languageColors: {
+    Python: { primary: '#38bdf8', secondary: '#1d4ed8', bg: '#0f223d', book: '#3b82f6' },
+    'Jupyter Notebook': { primary: '#fb923c', secondary: '#c2410c', bg: '#36190a', book: '#f97316' },
+    HTML: { primary: '#f87171', secondary: '#b91c1c', bg: '#381212', book: '#ef4444' },
+    CSS: { primary: '#c084fc', secondary: '#7e22ce', bg: '#27123a', book: '#a855f7' },
+    JavaScript: { primary: '#facc15', secondary: '#a16207', bg: '#332808', book: '#eab308' },
+    TypeScript: { primary: '#60a5fa', secondary: '#1d4ed8', bg: '#0f223d', book: '#2563eb' },
+    Shell: { primary: '#4ade80', secondary: '#15803d', bg: '#0d2e1a', book: '#22c55e' },
+    MATLAB: { primary: '#fb7185', secondary: '#be123c', bg: '#36101d', book: '#e11d48' },
+    Default: { primary: '#a78bfa', secondary: '#6d28d9', bg: '#22163b', book: '#8b5cf6' },
+  },
+};
