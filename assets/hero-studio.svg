@@ -71,7 +71,7 @@
     
 
     <rect x="56" y="160" width="110" height="14" rx="2" fill="#090d16" opacity="0.72"/>
-    <text x="62" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#94a3b8">Clear Night · 26°C</text>
+    <text x="62" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#94a3b8">Clear Night · 22°C</text>
   
 
     <rect x="44" y="40" width="182" height="148" fill="none" stroke="#4b3222" stroke-width="8"/>
@@ -139,15 +139,15 @@
           <text x="6" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5"><tspan fill="#38bdf8">Krishna-stack111:</tspan><tspan fill="#86efac"> chore: update...</tspan></text>
 <text x="6" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5"><tspan fill="#38bdf8">Krishna-stack111:</tspan><tspan fill="#86efac"> chore: update...</tspan></text>
 <text x="6" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5"><tspan fill="#38bdf8">Krishna-stack111:</tspan><tspan fill="#86efac"> chore: update...</tspan></text>
-<text x="6" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5"><tspan fill="#38bdf8">Krishna-stack111:</tspan><tspan fill="#86efac"> Update README.md</tspan></text>
-<text x="6" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5"><tspan fill="#38bdf8">Krishna-stack111:</tspan><tspan fill="#86efac"> chore: update...</tspan></text>
+<text x="6" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5"><tspan fill="#38bdf8">Krishna-stack111:</tspan><tspan fill="#86efac"> chore: update...</tspan></text>
+<text x="6" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5"><tspan fill="#38bdf8">Krishna-stack111:</tspan><tspan fill="#86efac"> Update README.md</tspan></text>
 <text x="6" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5"><tspan fill="#38bdf8">HAZOP-Analysis:</tspan><tspan fill="#86efac"> Update README.md</tspan></text>
 <text x="6" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5"><tspan fill="#38bdf8">HAZOP-Analysis:</tspan><tspan fill="#86efac"> Add files via u...</tspan></text>
 <text x="6" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5"><tspan fill="#38bdf8">Krishna-stack111:</tspan><tspan fill="#86efac"> chore: update...</tspan></text>
 <text x="6" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5"><tspan fill="#38bdf8">Krishna-stack111:</tspan><tspan fill="#86efac"> chore: update...</tspan></text>
 <text x="6" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5"><tspan fill="#38bdf8">Krishna-stack111:</tspan><tspan fill="#86efac"> chore: update...</tspan></text>
-<text x="6" y="154" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5"><tspan fill="#38bdf8">Krishna-stack111:</tspan><tspan fill="#86efac"> Update README.md</tspan></text>
-<text x="6" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5"><tspan fill="#38bdf8">Krishna-stack111:</tspan><tspan fill="#86efac"> chore: update...</tspan></text>
+<text x="6" y="154" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5"><tspan fill="#38bdf8">Krishna-stack111:</tspan><tspan fill="#86efac"> chore: update...</tspan></text>
+<text x="6" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5"><tspan fill="#38bdf8">Krishna-stack111:</tspan><tspan fill="#86efac"> Update README.md</tspan></text>
 <text x="6" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5"><tspan fill="#38bdf8">HAZOP-Analysis:</tspan><tspan fill="#86efac"> Update README.md</tspan></text>
 <text x="6" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5"><tspan fill="#38bdf8">HAZOP-Analysis:</tspan><tspan fill="#86efac"> Add files via u...</tspan></text>
         </g>
@@ -192,8 +192,8 @@
     <rect x="751" y="67" width="3" height="2" fill="#52525b"/>
     <rect x="735" y="83" width="2" height="3" fill="#52525b"/>
     <rect x="718" y="67" width="3" height="2" fill="#52525b"/>
-    <line x1="736" y1="68" x2="731.5" y2="76.9" stroke="#18181b" stroke-width="2.5" stroke-linecap="square"/>
-    <line x1="736" y1="68" x2="726.6" y2="57.6" stroke="#3f3f46" stroke-width="2" stroke-linecap="square"/>
+    <line x1="736" y1="68" x2="738.0" y2="58.2" stroke="#18181b" stroke-width="2.5" stroke-linecap="square"/>
+    <line x1="736" y1="68" x2="745.4" y2="78.4" stroke="#3f3f46" stroke-width="2" stroke-linecap="square"/>
     <circle cx="736" cy="68" r="2" fill="#18181b"/>
   
     
