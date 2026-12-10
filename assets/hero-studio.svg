@@ -65,7 +65,7 @@
     
 
     <rect x="56" y="160" width="79.19999999999999" height="14" rx="2" fill="#090d16" opacity="0.72"/>
-    <text x="62" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#94a3b8">Clear · 19°C</text>
+    <text x="62" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#94a3b8">Clear · 29°C</text>
   
 
     <rect x="44" y="40" width="182" height="148" fill="none" stroke="#4b3222" stroke-width="8"/>
@@ -186,8 +186,8 @@
     <rect x="751" y="67" width="3" height="2" fill="#52525b"/>
     <rect x="735" y="83" width="2" height="3" fill="#52525b"/>
     <rect x="718" y="67" width="3" height="2" fill="#52525b"/>
-    <line x1="736" y1="68" x2="731.5" y2="76.9" stroke="#18181b" stroke-width="2.5" stroke-linecap="square"/>
-    <line x1="736" y1="68" x2="727.8" y2="56.7" stroke="#3f3f46" stroke-width="2" stroke-linecap="square"/>
+    <line x1="736" y1="68" x2="742.1" y2="60.1" stroke="#18181b" stroke-width="2.5" stroke-linecap="square"/>
+    <line x1="736" y1="68" x2="750.0" y2="68.0" stroke="#3f3f46" stroke-width="2" stroke-linecap="square"/>
     <circle cx="736" cy="68" r="2" fill="#18181b"/>
   
     
