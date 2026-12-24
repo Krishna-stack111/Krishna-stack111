@@ -70,8 +70,16 @@
       </g>
     
 
-    <rect x="56" y="160" width="110" height="14" rx="2" fill="#090d16" opacity="0.72"/>
-    <text x="62" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#94a3b8">Clear Night · 23°C</text>
+      <g class="cloud-drift">
+        <rect x="64" y="64" width="46" height="12" fill="#334155"/>
+        <rect x="72" y="56" width="28" height="10" fill="#334155"/>
+        <rect x="148" y="72" width="48" height="12" fill="#334155"/>
+        <rect x="156" y="64" width="30" height="10" fill="#334155"/>
+      </g>
+    
+
+    <rect x="56" y="160" width="96" height="14" rx="2" fill="#090d16" opacity="0.72"/>
+    <text x="62" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#94a3b8">Overcast · 17°C</text>
   
 
     <rect x="44" y="40" width="182" height="148" fill="none" stroke="#4b3222" stroke-width="8"/>
@@ -192,8 +200,8 @@
     <rect x="751" y="67" width="3" height="2" fill="#52525b"/>
     <rect x="735" y="83" width="2" height="3" fill="#52525b"/>
     <rect x="718" y="67" width="3" height="2" fill="#52525b"/>
-    <line x1="736" y1="68" x2="731.4" y2="76.9" stroke="#18181b" stroke-width="2.5" stroke-linecap="square"/>
-    <line x1="736" y1="68" x2="729.0" y2="55.9" stroke="#3f3f46" stroke-width="2" stroke-linecap="square"/>
+    <line x1="736" y1="68" x2="744.5" y2="73.2" stroke="#18181b" stroke-width="2.5" stroke-linecap="square"/>
+    <line x1="736" y1="68" x2="740.3" y2="54.7" stroke="#3f3f46" stroke-width="2" stroke-linecap="square"/>
     <circle cx="736" cy="68" r="2" fill="#18181b"/>
   
     
